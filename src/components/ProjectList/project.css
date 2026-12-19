@@ -14,7 +14,7 @@
   transform: translateY(-2px);
 }
 
-.proj a {
+.proj-footer a {
   padding: 0.5rem 0.75rem;
   color: var(--text);
   display: flex;
@@ -27,6 +27,13 @@
   box-shadow: 2px 2px var(--shadow);
   transition: all 0.2s;
   font-size: 0.8em;
+}
+
+.projectlink {
+  display: inline-flex;
+  vertical-align: -0.25em;
+  margin-left: 0.3rem;
+  color: inherit;
 }
 
 .proj svg {
@@ -72,18 +79,18 @@
   margin-top: auto;
 }
 
-.technology:nth-child(4n) {
-  background-color: var(--tech-r);
-}
-.technology:nth-child(4n + 1) {
+.technology:nth-child(5n + 1) {
   background-color: var(--tech-g);
 }
-.technology:nth-child(4n + 2) {
+.technology:nth-child(5n + 2) {
   background-color: var(--tech-b);
 }
-.technology:nth-child(4n + 3) {
+.technology:nth-child(5n + 3) {
   background-color: var(--tech-y);
 }
-.proj .technology:nth-child(5) {
-  background-color: var(--tech-y);
+.technology:nth-child(5n + 4) {
+  background-color: var(--tech-r);
+}
+.technology:nth-child(5n) {
+  background-color: var(--tech-p);
 }

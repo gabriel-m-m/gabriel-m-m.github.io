@@ -4,10 +4,13 @@ const experiences = [
         "logo": "images/Geotab_Logo.png",
         "title": "Software Developer Intern",
         "startDate": "May 2025",
-        "endDate": "present",
+        "endDate": "Apr 2026, extended to Aug 2026",
         "responsibilities": [
-            "Migrating legacy application areas to React and applying modern software design principles",
-            "Delivering efficient, well-tested solutions ahead of Agile sprint deadlines"
+            "Led the investigation, prototyping, planning, and implementation of video integration into a production feature serving over 100,000 customers",
+            "Developed and maintained React TypeScript code, consistently delivered high-volume development work while applying modern software design principles",
+            "Diagnosed and resolved production issues, proactively addressed failing automated tests, and improved code reliability",
+            "Conducted code reviews, drove spike tickets, and contributed to technical retrospectives and team process improvements",
+            "Headed an intra-team discussion on effective AI usage in software development, ensuring accessibility for all audiences"
         ]
     },
     {
@@ -17,10 +20,10 @@ const experiences = [
         "startDate": "Sep 2024",
         "endDate": "April 2025",
         "responsibilities": [
-            "Developing an internal web application using Angular and TypeScript, with robust API endpoints harnessing C#, ASP.NET Core, and SQL",
-            "Collaborating with cross-functional teams to meet release deadlines using Agile methodologies",
-            "Applying object-oriented design principles to create high quality code",
-            "Performing regression testing and porting changes across multiple release versions"
+            "Developed an internal web application using Angular, .NET, and SQL, decreasing patch build times by over 50%",
+            "Collaborated with cross-functional teams to meet release deadlines using Agile methodologies",
+            "Applied object-oriented design principles to create high quality C# and TypeScript code",
+            "Performed manual regression testing and ported changes across multiple active release versions"
         ]
     },
     {

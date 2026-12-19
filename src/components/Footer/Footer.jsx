@@ -16,7 +16,7 @@ const Footer = () => {
                 </a>
                 <div className="footer-line-left animate"></div>
             </div>
-            <span className="note animate">Created by Gabriel Moosmann Mendez</span>
+            <span className="note animate">Hand-coded by Gabriel Moosmann Mendez</span>
         </footer>
     )
 }

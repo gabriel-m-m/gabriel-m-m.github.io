@@ -1,5 +1,24 @@
 const projects = [
     {
+        "thumbnail": "images/Puckbank.png",
+        "title": "Puckbank",
+        "thHeight": 504,
+        "thWidth": 640,
+        "description": "An all-in-one NHL analytics website.",
+        "technologies": ["NextJS", "React", "Tailwind", "Express", "SQLite", "NHL API"],
+        "link": "https://puckbank.com/"
+    },
+    {
+        "thumbnail": "images/Sunscore.png",
+        "title": "Sunscore",
+        "thHeight": 494,
+        "thWidth": 640,
+        "description": "A hackathon project that helps homeowners decide if solar panels are worthwhile.",
+        "technologies": ["NextJS", "React", "TypeScript", "Tailwind", "Google API"],
+        "github": "https://github.com/mojwinter/sunscore",
+        "link": "https://sunscore.tech/"
+    },
+    {
         "thumbnail": "images/TripSafe.png",
         "title": "TripSafe",
         "thHeight": 505,
